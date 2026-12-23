@@ -1,60 +1,49 @@
-# Hi, I'm Sanghmitra Maheshwari 👋
+# Sanghmitra Maheshwari
 
-### Senior Flutter Developer | AI & GIS Developer
+### Senior Flutter Developer | Mobile Application Engineer
 
-Project Scientist with 6+ years of software development experience, specializing in Flutter, Android, backend integration, geospatial applications and applied AI.
+Project Scientist with 6+ years of software development experience, specializing in Flutter, Android, backend integration, geospatial applications and applied artificial intelligence.
 
----
+Based in Lucknow, India | [LinkedIn](https://linkedin.com/in/sanghmitra-maheshwari-44881529)
 
-## 📱 Flutter & Android Applications
+## Project Portfolio
 
-- [Dachigam National Park Explorer](https://github.com/Sanghmitra278/dachigam_kiosk)
-- EV Three-Wheeler Application
-- BlinkChat Messaging Application
-- PDF Editor
-- Cell Minutes
+### 01. Flutter & Android Applications
 
----
+- **[Dachigam National Park Explorer](https://github.com/Sanghmitra278/dachigam_kiosk)** — Interactive visitor kiosk developed using Flutter Web and Android.
+- **EV Three-Wheeler** — Electric vehicle dashboard and mobility application.
+- **BlinkChat** — Flutter-based messaging application.
 
-## 🤖 AI & Computer Vision
+### 02. AI & Computer Vision
 
-- [Crop Disease Detection AI](https://github.com/Sanghmitra278/crop_disease_ai)
-- Crop Disease AI v2
-- [Face AI Service](https://github.com/Sanghmitra278/face-ai-service)
-- AI-Based Attendance Application
+- **[Crop Disease Detection](https://github.com/Sanghmitra278/crop_disease_ai)** — AI-powered crop and leaf disease identification.
+- **Crop Disease AI V2** — Extended crop disease detection application.
+- **[Face AI Service](https://github.com/Sanghmitra278/face-ai-service)** — Backend service supporting facial recognition.
+- **AI Attendance** — Face registration and attendance workflow.
 
----
+### 03. GIS & Location-Based Applications
 
-## 🌍 GIS & Location-Based Applications
+- **Orchard Mapping** — GPS-enabled agricultural mapping and registration.
+- **GeoTransit** — Multi-route navigation and location-based services.
+- **Router App** — Flutter routing application.
 
-- Horticulture Orchard Mapping
-- GeoTransit Navigation
-- Router Application
+### 04. Backend & API Development
 
----
+- **Blink API** — Java-based backend for messaging workflows.
 
-## ⚙️ Backend & API Development
+## Technical Expertise
 
-- Blink API
-- REST API Integration
-- Spatial Database Services
-
----
-
-## 🛠️ Technical Skills
-
-- **Mobile:** Flutter, Dart, Android
-- **State Management:** BLoC, Provider, Riverpod
-- **Backend:** Spring Boot, Flask, FastAPI
-- **Databases:** PostgreSQL, PostGIS, SQLite, MySQL
-- **AI/ML:** Python, TensorFlow, Keras, OpenCV
-- **GIS:** ArcGIS, QGIS, GPS, Google Maps
+| Domain | Technologies |
+| :--- | :--- |
+| Mobile Development | Flutter, Dart, Android |
+| State Management | BLoC, Provider, Riverpod |
+| Backend Development | Spring Boot, Flask, FastAPI |
+| Databases | PostgreSQL, PostGIS, SQLite, MySQL |
+| Cloud & Integration | Firebase, REST APIs |
+| Artificial Intelligence | Python, TensorFlow, Keras, OpenCV |
+| Geospatial Technologies | ArcGIS, QGIS, WMS, WFS, GPS |
+| Development Tools | Git, GitHub, Android Studio, VS Code |
 
 ---
 
-## 🔗 Connect with me
-
-[LinkedIn](https://linkedin.com/in/sanghmitra-maheshwari-44881529)
-
-*Some projects are private due to professional
-confidentiality requirements.*
+Some project repositories are private due to professional confidentiality requirements.
